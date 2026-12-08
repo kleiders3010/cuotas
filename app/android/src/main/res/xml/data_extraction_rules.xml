@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The list of purchases has no other copy than this phone (APP-RULES 16): it goes in the phone's own backup and in a
+     phone-to-phone copy. The pending "Save as" bytes don't. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="file" path="purchases" />
+        <include domain="file" path="settings" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="purchases" />
+        <include domain="file" path="settings" />
+    </device-transfer>
+</data-extraction-rules>
