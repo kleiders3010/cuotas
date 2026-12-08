@@ -14,7 +14,7 @@ Default language: es-419 (the app is for Argentina).
 Escribí el precio de contado, las cuotas y la inflación que esperás: Cuotas te dice qué conviene en plata de hoy y desde qué inflación ganan las cuotas. Anotá tus compras en cuotas y mirá cuánto te toca este mes y los próximos. Sin cuenta, sin anuncios, funciona sin internet.
 
 COMPARAR
-Precio de contado o "% de descuento pagando contado"; cada cuota o el total; la primera cuota hoy o con el resumen del mes que viene. Ves cuánto valen hoy las cuotas, el recargo sobre el contado y la inflación mensual a partir de la cual convienen las cuotas.
+Precio de contado, o cuánto te rebajan por pagar contado (en %); cada cuota o el total; la primera cuota hoy o con el resumen del mes que viene. Ves cuánto valen hoy las cuotas, el recargo sobre el contado y la inflación mensual a partir de la cual convienen las cuotas.
 
 MIS CUOTAS
 Cada compra dice en qué cuota vas ("Cuota 3 de 6 este mes") y cuántas faltan. Mirá lo que te toca este mes, el que viene y los siguientes, y cuánto queda por pagar. Borrá con Deshacer, sacá las terminadas, guardá una copia y restaurala.
